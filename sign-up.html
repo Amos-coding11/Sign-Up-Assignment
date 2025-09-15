@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="sign-up.css" defer></script>
+</head>
+<body>
+    <div id="oldDiv">
+        <div id="contents">
+            <div id="texts">
+                <div id="header">Sign up</div>
+                <input id="name" type="text" placeholder="Name">
+                <input id="email" type="text" placeholder="Email">
+                <input id="password" type="text" placeholder="Password">
+                <button id="btn">Sign up</button>
+                <div id="acc">Already have an account? Log In</div>
+            </div>
+            <div id ="down">
+                <div id="divider"><span>──────────── or ─────────── </span></div>
+                <div id="btn2">Sign up with Goggle</div>
+            </div>
+            
+        </div>
+    </div>
+    
+
+
+</body>
+</html>
+
+<script>
+    let oldDivDom=document.getElementById('oldDiv')
+    oldDivDom.style.justifyContent='center'
+    oldDivDom.style.display='flex'
+
+    const contentsDom  = document .getElementById('contents')
+    contentsDom.style.width="300px"
+    contentsDom.style.height='400px'
+    
+ 
+    contentsDom.style.boxShadow='2px 2px 2px 2px grey'
+    
+    const headerDom=document .getElementById('header')
+    headerDom.style.fontSize='20px'
+
+    
+    let textsDom =document.getElementById('texts')
+    textsDom.style.display='flex'
+    textsDom.style.alignItems='center'
+    textsDom.style.flexDirection='column'
+    textsDom.style.gap='15px'
+
+    let emailDom =document.getElementById('email')
+    emailDom.style.width='200px'
+    emailDom.style.height='25px'
+    emailDom.style.borderRadius='5px'
+
+    let passwordDom =document.getElementById('password')
+    passwordDom.style.width='200px'
+    passwordDom.style.height='25px'
+    passwordDom.style.borderRadius='5px'
+
+    let nameDom =document.getElementById('name')
+    nameDom.style.width='200px'
+    nameDom.style.height='25px'
+    nameDom.style.borderRadius='5px'
+    
+    let btnDom=document.getElementById('btn')
+    btnDom.style.backgroundColor='grey'
+    btnDom.style.width='210px'
+    btnDom.style.fontSize='14px'
+    btnDom.style.height ='29px'
+    btnDom.style.color ='white'
+    btnDom.style.borderRadius='5px'
+
+    let accDom=document.getElementById('acc')
+    accDom.style.color='white'
+    
+    let downDom=document.getElementById('down')
+    downDom.style.display='flex'
+    downDom.style.gap='20px'
+    downDom.style.flexDirection='column'
+    downDom.style.alignItems='center'
+
+
+    let dividerDom=document.getElementById('divider')
+    dividerDom.style.gap='10px'
+    dividerDom.style.paddingTop='15px'
+    dividerDom.style.color='black'
+   
+    
+    let btn2Dom=document.getElementById('btn2')
+    btn2Dom.style.border='2px solid black'   
+    btn2Dom.style.width ='200px' 
+    btn2Dom.style.textAlign='center'  
+    btn2Dom.style.paddingTop='5px'
+    btn2Dom.style.height ='23px'   
+    btn2Dom.style.fontSize ='15px'   
+
+</script>
